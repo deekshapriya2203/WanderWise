@@ -1,0 +1,10 @@
+.adminimg{
+    width: 650px;
+    height: auto;
+}
+#containers{
+    justify-content: center;
+  display: flex;
+
+    
+}

@@ -1,0 +1,10 @@
+.editpen{
+    color: rgb(56, 255, 56);
+    border: 0.5px solid white ;
+
+   
+}
+.editpen:hover{
+    box-shadow:  0 0 0 0 10px  rgb(56, 255, 56) ;
+    cursor: pointer;
+}

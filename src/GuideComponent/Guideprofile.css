@@ -1,0 +1,17 @@
+.BsChek2{
+    color: rgb(74, 255, 74);
+    font-size: xx-large;
+    font-weight: bold;
+    cursor: pointer;
+}
+.cardwidth{
+    width: 300px;
+}
+.imgeprofile{
+   
+    /*margin: 0 auto;
+    */width: 250px;
+    height: auto;
+    border-radius: 50%;
+ 
+}

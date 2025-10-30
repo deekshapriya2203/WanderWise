@@ -1,0 +1,18 @@
+.navmine{
+    z-index: 2;
+    position: sticky;
+    top: 0;
+    top: 0;background-color: #003b95;
+    height: 60px;
+  
+  }
+  #navbaraline{
+    position: relative;
+    display: flex;
+    justify-content: space-around;
+
+  }
+.navbaramin{
+  background-color: #F0F3FF;
+  color: black;
+}

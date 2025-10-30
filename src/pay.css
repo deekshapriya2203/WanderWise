@@ -1,0 +1,21 @@
+.pay{
+    background-color: purple;
+}
+.qr{
+    position: fixed;
+    left: 550px;
+    top: 150px;
+    border: 8px;
+}
+.pay-btn{
+    position: fixed;
+    left: 550px;
+    top: 440px;
+    width: 228px;
+}
+.pay-btn1{
+    position: fixed;
+    left: 550px;
+    top: 390px;
+    width: 228px;
+}
